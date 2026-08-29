@@ -1,0 +1,16 @@
+{
+  "name": "ঢাকা পেপার্স ফটোকার্ড জেনারেটর",
+  "short_name": "DP ফটোকার্ড",
+  "description": "নিউজ কার্ড ও কোটেশন কার্ড জেনারেটর",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#141210",
+  "theme_color": "#141210",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
